@@ -215,7 +215,6 @@
     (ok escrow-id)
   )
 )
-
 ;; Approve escrow release (buyer or seller)
 (define-public (approve-escrow (escrow-id uint))
   (let ((escrow-data (unwrap! (map-get? escrows escrow-id) ERR_ESCROW_NOT_FOUND))
