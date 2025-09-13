@@ -290,7 +290,6 @@
     (ok payment-id)
   )
 )
-
 ;; Execute recurring payment
 (define-public (execute-recurring-payment (payment-id uint))
   (let ((payment-data (unwrap! (map-get? recurring-payments payment-id) ERR_PAYMENT_NOT_FOUND))
