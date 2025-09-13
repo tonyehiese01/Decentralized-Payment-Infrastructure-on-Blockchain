@@ -185,7 +185,6 @@
     (ok payment-id)
   )
 )
-
 ;; Create escrow payment
 (define-public (create-escrow (seller principal) (amount uint) (description (string-utf8 256)) (arbitrator (optional principal)))
   (let ((escrow-id (get-next-escrow-id))
