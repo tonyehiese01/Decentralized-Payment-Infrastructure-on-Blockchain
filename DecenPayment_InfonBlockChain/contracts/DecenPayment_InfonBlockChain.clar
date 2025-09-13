@@ -244,7 +244,6 @@
     )
   )
 )
-
 ;; Private function to release escrow funds
 (define-private (release-escrow-funds (escrow-id uint))
   (let ((escrow-data (unwrap! (map-get? escrows escrow-id) ERR_ESCROW_NOT_FOUND))
