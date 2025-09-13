@@ -266,7 +266,6 @@
     (ok true)
   )
 )
-
 ;; Create recurring payment
 (define-public (create-recurring-payment (recipient principal) (amount uint) (interval uint) (description (string-utf8 256)))
   (let ((payment-id (get-next-payment-id))
