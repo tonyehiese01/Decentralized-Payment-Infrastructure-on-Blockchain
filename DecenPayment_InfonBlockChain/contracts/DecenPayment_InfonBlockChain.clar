@@ -154,7 +154,6 @@
     (ok amount)
   )
 )
-
 ;; Create instant payment
 (define-public (create-payment (recipient principal) (amount uint) (description (string-utf8 256)))
   (let ((payment-id (get-next-payment-id))
